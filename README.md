@@ -9,7 +9,11 @@ I'm Rasaq Abdulahi Oyeleke, a chemical engineer working in technical sales in La
 - **HSE:** risk assessment templates (planned)
 - **PFD and P&ID:** process drawings with notes (planned)
 - **Python:** engineering scripts (planned)
-- **Excel:** RFQ and bid comparison tools (planned)
+- **Excel:** [pump quote comparison](pump-quote-comparison/), a sample RFQ and bid comparison workbook
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/rasaq-abdulahi-oyeleke)
 
 ## Note
 
